@@ -1,5 +1,2 @@
-<<<<<<< HEAD
 Hello from Master
-=======
 Hello from Dev
->>>>>>> dev
