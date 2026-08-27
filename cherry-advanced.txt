@@ -1,2 +1,3 @@
 Cherry base
 Cherry feature 1
+Cherry feature 2
