@@ -1,1 +1,2 @@
 Stash line 1
+Stash line 2
